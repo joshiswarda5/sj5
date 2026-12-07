@@ -12,4 +12,18 @@ jobs:
         run: |
           node -v
           npm -v
-          
+  parallel-job-macos:
+    runs-on: macos-latest
+    steps:
+      - name: View SW version
+        run: sw_version
+  dependent-job:
+    runs-on: windows-latest
+    needs: run-shell-commands
+    steps:
+      - name: echostring
+        run: Write-Output "Windows String"
+      - name: Error Step
+        run: doesnotexists 
+        
+    
