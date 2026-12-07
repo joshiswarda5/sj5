@@ -1,0 +1,15 @@
+name: First yaml
+
+on: [push]
+
+jobs:
+  run-shell-commands:
+    runs-on: ubuntu-22.04
+    steps:
+      - name: echo string
+        run: echo "hello"
+      - name: multiline
+        run: |
+          node -v
+          npm -v
+          
