@@ -7,7 +7,7 @@ jobs:
     steps:
       - name: Simple JS Action
         id: greet
-        uses: ./.github/workflows/simple-actions.yml
+        uses: ./.github/actions/greet
         with:
           who-to-greet: Swarda
       - name: log greeting time
